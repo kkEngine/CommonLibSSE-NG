@@ -19,7 +19,7 @@ namespace RE
 		// override (MagicCaster)
 		void           CastSpellImmediate(MagicItem* a_spell, bool a_noHitEffectArt, TESObjectREFR* a_target, float a_effectiveness, bool a_hostileEffectivenessOnly, float a_magnitudeOverride, Actor* a_blameActor) override;  // 01
 		void           FinishCastImpl() override;                                                                                                                                                                                // 07 - { return; }
-		TESObjectREFR* GetCasterStatsObject() const override;                                                                                                                                                                    // 0B - { return 0; }
+		TESObjectREFR* GetCasterStatsObject() const override;                                                                                                                                                                    // 0B - { return owner; }
 		Actor*         GetCasterAsActor() const override;                                                                                                                                                                        // 0C - { return 0; }
 		TESObjectREFR* GetCasterObjectReference(Actor** a_outCaster) const override;                                                                                                                                             // 0D
 		NiNode*        GetMagicNode() override;                                                                                                                                                                                  // 0E - { return 0; }
@@ -27,9 +27,9 @@ namespace RE
 		void           LoadGame(BGSLoadGameBuffer* a_buf) override;                                                                                                                                                              // 19
 
 		// members
-		TESObjectREFR* unk58;       // 58
-		ActorHandle    blameActor;  // 60
-		std::uint32_t  unk64;       // 64
+		TESObjectREFR* owner;              // 58
+		ActorHandle    blameActor;         // 60
+		std::uint32_t  unk64;              // 64
 	};
 	static_assert(sizeof(NonActorMagicCaster) == 0x68);
 }

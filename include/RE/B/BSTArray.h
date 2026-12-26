@@ -703,6 +703,9 @@ namespace RE
 		std::uint32_t _size{ 0 };        // 08
 	};
 
+	template <class T, std::uint32_t N = 1>
+	using BSTSmallArray = BSTArray<T, BSTSmallArrayHeapAllocator<sizeof(T) * N>>;
+
 	template <class T>
 	class BSTSmallSharedArray
 	{

@@ -86,8 +86,26 @@ namespace RE::Offset
 
 	namespace BSAudioManager
 	{
+		constexpr auto CacheSpinLock = RELOCATION_ID(523579, 410115);
+		constexpr auto ComposeMessage = RELOCATION_ID(66453, 67717);
 		constexpr auto GetSingleton = RELOCATION_ID(66391, 67652);
-		constexpr auto BuildSoundDataFromDescriptor = RELOCATION_ID(66404, 67666);
+		constexpr auto GetSoundHandle = RELOCATION_ID(66404, 67666);
+		constexpr auto GetSoundHandleByFile = RELOCATION_ID(66402, 67664);
+		constexpr auto GetSoundHandleByName = RELOCATION_ID(66403, 67665);
+		constexpr auto KillAll = RELOCATION_ID(66405, 67668);
+		constexpr auto PrecacheDescriptor = RELOCATION_ID(66456, 67720);
+		constexpr auto QPlatformInstance = RELOCATION_ID(66392, 67653);
+		constexpr auto ReleaseAllSounds = RELOCATION_ID(66472, 67736);
+	}
+
+	namespace BSGameSound
+	{
+		constexpr auto SetOutputModel = RELOCATION_ID(66646, 67892);
+	}
+
+	namespace BSSoundCategoryHandle
+	{
+		constexpr auto SetFrequency = RELOCATION_ID(66606, 67846);
 	}
 
 	namespace BSInputDeviceManager
@@ -144,12 +162,25 @@ namespace RE::Offset
 
 	namespace BSSoundHandle
 	{
+		constexpr auto FadeInPlay = RELOCATION_ID(66384, 67645);
+		constexpr auto FadeOutAndRelease = RELOCATION_ID(66385, 67646);
+		constexpr auto GetDuration = RELOCATION_ID(66369, 67630);
+		constexpr auto IsPlaying = RELOCATION_ID(66359, 67620);
 		constexpr auto IsValid = RELOCATION_ID(66360, 67621);
-		constexpr auto Play = RELOCATION_ID(66355, 67616);
-		constexpr auto SetObjectToFollow = RELOCATION_ID(66375, 67636);
-		constexpr auto SetPosition = RELOCATION_ID(66370, 67631);
 		constexpr auto Pause = RELOCATION_ID(66357, 67618);
+		constexpr auto Play = RELOCATION_ID(66355, 67616);
+		constexpr auto SetFrequency = RELOCATION_ID(66366, 67627);
+		constexpr auto SetObjectToFollow = RELOCATION_ID(66375, 67636);
+		constexpr auto SetOutputModel = RELOCATION_ID(66363, 67624);
+		constexpr auto SetPosition = RELOCATION_ID(66370, 67631);
+		constexpr auto SetVolume = RELOCATION_ID(66365, 67626);
 		constexpr auto Stop = RELOCATION_ID(66358, 67619);
+	}
+
+	namespace BSXAudio2GameSound
+	{
+		constexpr auto AudioImplementation = RELOCATION_ID(523613, 410149);
+		constexpr auto SeekInSamples = RELOCATION_ID(66772, 68013);
 	}
 
 	namespace BSString
@@ -521,6 +552,12 @@ namespace RE::Offset
 	namespace TES
 	{
 		constexpr auto Singleton = RELOCATION_ID(516923, 403450);
+	}
+
+	namespace TESAudio
+	{
+		constexpr auto ClearAcousticSpace = RELOCATION_ID(34309, 35131);
+		constexpr auto SetAcousticSpace = RELOCATION_ID(34308, 35130);
 	}
 
 	namespace TESCamera
